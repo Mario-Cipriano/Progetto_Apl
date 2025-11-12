@@ -1,0 +1,11 @@
+[
+  {
+    "id": 2,
+    "idNoleggio": 1,
+    "idModello": 4,
+    "idCliente": 1,
+    "testo": "Bici robusta e performante, ideale per i percorsi più lunghi. Un piacere",
+    "voto": 1,
+    "stato": "Approvata"
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "idNoleggio": 2,
+    "idModello": 4,
+    "idCliente": 1,
+    "testo": "bella bici",
+    "voto": 3,
+    "stato": "Approvata"
+  }
+]
